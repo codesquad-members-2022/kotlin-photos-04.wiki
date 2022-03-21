@@ -18,3 +18,6 @@
 - 👉 매일 24:00 시전에 올라온 pr이 있다면 자신의 의견을 자유롭게 남기는 방식 
 - Pn룰의 p1과 p5만을 사용하기로 하였습니다.
 (https://blog.banksalad.com/tech/banksalad-code-review-culture/)
+
+### 📚 아침 코드 리뷰
+- 👉 매일 아침 스크럼 이후에 코드 merge 진행
